@@ -27,5 +27,6 @@ See BUILD_AND_REPRODUCE.md and AUDIO_BUILD_AND_LICENSES.md for provenance and bu
 - Sprite contribution license: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), see [SpriteCollab README](https://github.com/PMDCollab/SpriteCollab/blob/master/README.md).
 - Modification: converted and resized into ICO by motiti (noncommercial fan project). The sprite is not relicensed under the application GPL; underlying Pokemon characters and trademarks remain the property of their owners.
 - No album cover artwork (including encrypted artwork), game audio, ROM or keys are distributed.
+- Title maps: created and contributed by motiti (five languages). Individual game and track names remain attributable to their respective owners.
 
 Microsoft Visual C++ runtime and UCRT binaries are not bundled. Windows 10/11 supplies UCRT; obtain the official x64 Visual C++ Redistributable if needed: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist.
