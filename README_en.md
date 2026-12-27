@@ -1,6 +1,6 @@
 # USUM OST Tool V1.1
 
-A Windows application for converting BCSTM audio files from Pokémon Ultra Sun and Pokémon Ultra Moon into common audio formats with track names and metadata.
+A Windows application for converting BCSTM audio from Pokémon Ultra Sun and Pokémon Ultra Moon into common audio formats with track names and metadata.
 
 ## System requirements
 
@@ -8,49 +8,56 @@ A Windows application for converting BCSTM audio files from Pokémon Ultra Sun a
 
 ## How to use
 
-1. From your own legally obtained copy of Pokémon Ultra Sun or Pokémon Ultra Moon, extract the ROMFS with Azahar or a Nintendo 3DS. Copy the `.bcstm` files in `(Title ID)\data\sound` to a folder of your choice.
+1. Extract the RomFS from your own dumped copy of Pokémon Ultra Sun or Pokémon Ultra Moon using Azahar or a Nintendo 3DS. Copy the `.bcstm` files from `(Title ID)\data\sound` to a folder of your choice.
    - Ultra Sun title ID: `00040000001B5000`
    - Ultra Moon title ID: `00040000001B5100`
-2. Keep `USUM OST Tool.exe` and its `_internal` folder together, then launch the EXE.
+2. Keep `USUM OST Tool.exe` and the `_internal` folder together, then launch the EXE.
 3. Select the folder containing the source `.bcstm` files.
-4. Choose Ultra Sun or Ultra Moon. Set the output format, GUI language, track-name language, track selection, loop options, target duration, crossfade, parallel worker count, metadata, and cover-art options as needed.
-5. Start conversion. You can stop an active batch from the application.
+4. Choose Ultra Sun or Ultra Moon, then set the output format, GUI language, track-name language, track selection, loop options, target playback duration, crossfade, parallel worker count, metadata, and cover art.
+5. Start conversion. You can stop a batch in progress from the application.
 
-## Supported conversion and metadata
+## Conversion and metadata
 
 - WAV, MP3, ALAC, and FLAC output
-- Five GUI languages and five independent track-name languages
+- Five GUI and track-name languages
 - Manual loop count or automatic loop count based on a target duration
-- Optional loop crossfade and parallel conversion
-- Title, artist, album, composer, genre, and track-number tags
-- Optional cover-art embedding from an available image
+- Loop crossfade and parallel conversion
+- Title, artist, album, composer, genre, and track number tags
+- Cover art embedding from a usable image
 
-The five title maps (jp.txt, en.txt, ko.txt, zh-CN.txt and zh-TW.txt) contributed by motiti are bundled and detected automatically. You may optionally provide your own authorized title-map folder. The GUI language and track-name language are separate settings. The selected track name is used for both the output filename and the title tag. A track without a translated title falls back to its Japanese title and is noted in the log.
+The five track-name tables (jp.txt, en.txt, ko.txt, zh-CN.txt, zh-TW.txt), compiled by motiti, are included. GUI language and track-name language can be selected independently. Tracks without a translated title use their Japanese title.
 
 ## Output location
 
-The application creates an `output` folder inside the selected output-parent folder. The default parent is the folder containing the EXE. You can choose another parent folder in the GUI. Logs are saved in a `logs` folder beside the EXE.
+The application creates an `output` folder in the selected output parent folder and saves converted files there. By default, the parent is the folder containing the EXE. You can select another parent folder using the GUI button. Logs are saved in the `logs` folder beside the EXE.
 
 ## Additional notes
 
-- Registered track names cover BGM introduced in Ultra Sun and Ultra Moon and BGM absent from the official "Pokémon Sun & Moon Super Music Complete" soundtrack.
-- The setting for tracks without a registered title controls whether those tracks are included in a batch.
-- Input BCSTM files are always kept. Temporary conversion files are cleaned up by the application.
-- Cover art is embedded when a usable image is selected. If no image is available, the output has no cover image. Cover art is not bundled.
-- Settings are saved per user under `%APPDATA%\USUM OST Tool\settings.json`.
-- The application package does not include game files, extracted audio, or converted music. Users must provide files they are authorized to use.
+- The registered tracks are BGM introduced in Ultra Sun and Ultra Moon or BGM not included in the official Pokémon Sun & Moon Super Music Collection soundtrack.
+- Choose whether to include tracks without registered titles in a batch using the corresponding setting.
+- Input BCSTM files are always retained. The application removes temporary conversion files.
+- When you select a usable cover image, it is embedded in the metadata. If the image is unavailable, the output has no cover. Cover images are not included.
+- Settings are saved per user in `%APPDATA%\USUM OST Tool\settings.json`.
+- The application contains no game data or converted music. Provide your own files that you are authorized to use.
+- If the application does not start, install the [Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
 
 ## Credits
 
 Code: Codex, Qwen
 
-Track naming, configuration, fixes, and other adjustments: もちち/motiti (Tw: @motini4108n4)
+Track naming, configuration, fixes, and other adjustments: もちち (motiti)
 
-
-## Artwork and dependencies
-
-Cover artwork is not included. Please prepare your own image that you are authorized to use, and select it in the application. If the app does not start, install the [official Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
+Original UI icon sprite: [baronessfaron / PMDCollab SpriteCollab](https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0800/0003) ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)). Converted and adjusted into an ICO by motiti.
 
 ## Licenses
 
-See [THIRD_PARTY.md](THIRD_PARTY.md), [LICENSE](LICENSE), and [LICENSE_SCOPE.md](LICENSE_SCOPE.md). Build instructions: [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md).
+The original application code is licensed under GPL-3.0-or-later. Third-party software and materials are subject to their respective licenses.
+
+- [LICENSE](LICENSE): application license text
+- [LICENSE_SCOPE.md](LICENSE_SCOPE.md): license scope
+- [THIRD_PARTY.md](THIRD_PARTY.md): third-party license notices and credits
+- [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md): build and reproduction instructions
+- Inside the Windows x64 distribution ZIP: license texts and notices are included in `LICENSE`, `THIRD_PARTY.md`, and `_internal/licenses/`.
+- [Corresponding sources](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.1-source): application and third-party component sources and build materials.
+
+Rights to game names, trademarks, music and images remain with their respective owners. This is an unofficial fan-made tool.
