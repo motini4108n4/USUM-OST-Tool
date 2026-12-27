@@ -25,7 +25,7 @@
 - タイトル、アーティスト、アルバム、作曲者、ジャンル、トラック番号のタグ
 - 利用可能な画像を使ったカバーアートの埋め込み
 
-もちち作成の5言語の曲名対応表（jp.txt、en.txt、ko.txt、zh-CN.txt、zh-TW.txt）を同梱しています。GUIと曲名の言語は独立して設定でき、翻訳がない曲は日本語の曲名を使用します。
+自分が作成した5言語の曲名対応表（jp.txt、en.txt、ko.txt、zh-CN.txt、zh-TW.txt）を同梱しています。GUIと曲名の言語は独立して設定でき、翻訳がない曲は日本語の曲名を使用します。
 
 ## 出力先
 
@@ -47,7 +47,7 @@
 
 曲名設定、設定内容、修正など: もちち（motiti）
 
-UIアイコンの原画: [baronessfaron / PMDCollab SpriteCollab](https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0800/0003)（[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)）。もちちがICOに変換・調整しました。
+UIアイコンの原画: [baronessfaron / PMDCollab SpriteCollab](https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0800/0003)（[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)）。自分でICOに変換・調整しました。
 
 ## ライセンス
 
