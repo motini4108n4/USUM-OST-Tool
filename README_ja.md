@@ -1,14 +1,14 @@
 # USUM OST Tool V1.1
 
-『ポケットモンスター ウルトラサン・ウルトラムーン』のBCSTM音声を、曲名やタグ情報を付けて一般的な音声形式へ変換するWindowsアプリです。
+『ポケットモンスター ウルトラサン・ウルトラムーン』のBCSTM音声を、曲名やタグ情報を付けて一般的な音声形式へ変換するWindows向けアプリです。
 
 ## 動作環境
 
-- Windows 10以降、64-bit
+- Windows 10以降、64ビット
 
 ## 使い方
 
-1. 自分で吸い出したしたウルトラサンまたはウルトラムーンから、AzaharまたはNintendo 3DS実機でROMFSを抽出します。(タイトルID)\data\soundフォルダー内の`.bcstm`ファイルを任意の場所へコピーします。
+1. 自分で吸い出したウルトラサンまたはウルトラムーンから、AzaharまたはNintendo 3DS実機でRomFSを抽出します。`(タイトルID)\data\sound` フォルダー内の`.bcstm`ファイルを任意の場所へコピーします。
    - ウルトラサンのタイトルID: `00040000001B5000`
    - ウルトラムーンのタイトルID: `00040000001B5100`
 2. `USUM OST Tool.exe`と`_internal`フォルダーを同じ場所に置いたまま、EXEを起動します。
@@ -25,7 +25,7 @@
 - タイトル、アーティスト、アルバム、作曲者、ジャンル、トラック番号のタグ
 - 利用可能な画像を使ったカバーアートの埋め込み
 
-もちち作成の曲名対応表（jp.txt、en.txt、ko.txt、zh-CN.txt、zh-TW.txt）を同梱しています。通常は追加設定不要です。利用可能な独自対応表を指定することもできます。GUI表示言語と曲名の言語は独立して設定できます。選択した曲名は出力ファイル名とTITLEタグに反映されます。翻訳がない曲は日本語の曲名を使用し、その結果をログに記録します。
+もちち作成の5言語の曲名対応表（jp.txt、en.txt、ko.txt、zh-CN.txt、zh-TW.txt）を同梱しています。GUIと曲名の言語は独立して設定でき、翻訳がない曲は日本語の曲名を使用します。
 
 ## 出力先
 
@@ -38,18 +38,26 @@
 - 入力したBCSTMファイルは常に保持されます。一時変換ファイルはアプリが削除します。
 - 使用可能なカバー画像を選択すると、タグに埋め込まれます。画像が見つからない場合はカバーなしで出力します。カバー画像は同梱していません。
 - 設定はユーザーごとに`%APPDATA%\USUM OST Tool\settings.json`へ保存されます。
-- ソフトにはゲームデータ、変換済み楽曲は含まれません。使用権を持つファイルをご自身で用意してください。
+- このアプリにはゲームデータ、変換済み楽曲は含まれません。自分で吸い出したファイルを用意してください。
+- 起動しない場合は [Microsoft Visual C++ x64 再頒布パッケージ](https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist) をインストールしてください。
 
 ## クレジット
 
-コード: Codex, Qwen,
+コード: Codex, Qwen
 
-曲名設定、設定内容、修正など: もちち/motiti
+曲名設定、設定内容、修正など: もちち（motiti）
 
-## カバーアートと動作環境
-
-カバーアートは同梱していません。利用権限のある画像をご自身で用意し、ツール内で選択してください。起動しない場合は [Microsoft Visual C++ x64 再頒布パッケージ](https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist) をインストールしてください。
+UIアイコンの原画: [baronessfaron / PMDCollab SpriteCollab](https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0800/0003)（[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)）。もちちがICOに変換・調整しました。
 
 ## ライセンス
 
-[THIRD_PARTY.md](THIRD_PARTY.md)、[LICENSE](LICENSE)、[LICENSE_SCOPE.md](LICENSE_SCOPE.md)。ビルド手順は [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md) を参照。
+アプリの自作コードは GPL-3.0-or-later です。第三者ソフトウェアや素材には各ライセンスが適用されます。
+
+- [LICENSE](LICENSE)：アプリのライセンス本文
+- [LICENSE_SCOPE.md](LICENSE_SCOPE.md)：ライセンスの適用範囲
+- [THIRD_PARTY.md](THIRD_PARTY.md)：第三者ライセンスとクレジット
+- [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md)：ビルド・再現手順
+- Windows x64配布ZIP内：`LICENSE`、`THIRD_PARTY.md`、`_internal/licenses/`にライセンス・通知を収録しています。
+- [対応ソース一式](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.1-source)：アプリおよび第三者コンポーネントのソース、ビルド資料。
+
+ゲームの名称・商標・楽曲・画像等の権利は各権利者に帰属します。本ツールは非公式のファン制作物です。
