@@ -25,7 +25,7 @@ A Windows application for converting BCSTM audio from Pokémon Ultra Sun and Pok
 - Title, artist, album, composer, genre, and track number tags
 - Cover art embedding from a usable image
 
-The five track-name tables (jp.txt, en.txt, ko.txt, zh-CN.txt, zh-TW.txt), compiled by motiti, are included. GUI language and track-name language can be selected independently. Tracks without a translated title use their Japanese title.
+I have included the five track-name tables (jp.txt, en.txt, ko.txt, zh-CN.txt, zh-TW.txt) that I compiled. GUI language and track-name language can be selected independently. Tracks without a translated title use their Japanese title.
 
 ## Output location
 
@@ -47,7 +47,7 @@ Code: Codex, Qwen
 
 Track naming, configuration, fixes, and other adjustments: もちち (motiti)
 
-Original UI icon sprite: [baronessfaron / PMDCollab SpriteCollab](https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0800/0003) ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)). Converted and adjusted into an ICO by motiti.
+Original UI icon sprite: [baronessfaron / PMDCollab SpriteCollab](https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0800/0003) ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)). I converted and adjusted the sprite into an ICO.
 
 ## Licenses
 
