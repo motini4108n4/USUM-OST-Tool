@@ -38,11 +38,11 @@ The application creates an `output` folder inside the selected output-parent fol
 - Input BCSTM files are always kept. Temporary conversion files are cleaned up by the application.
 - Cover art is embedded when a usable image is selected. If no image is available, the output has no cover image. Cover art is not bundled.
 - Settings are saved per user under `%APPDATA%\USUM OST Tool\settings.json`.
-- The application package does not include game files, ROMs, keys, BIOS files, extracted audio, or converted music. Users must provide files they are authorized to use.
+- The application package does not include game files, extracted audio, or converted music. Users must provide files they are authorized to use.
 
 ## Credits
 
-Code: Codex, Qwen, Strata
+Code: Codex, Qwen
 
 Track naming, configuration, fixes, and other adjustments: もちち/motiti (Tw: @motini4108n4)
 
