@@ -9,12 +9,12 @@ See THIRD_PARTY.md for licenses and provenance. Windows 10/11 uses its system UC
 2. Extract the application source ZIP. Install CPython 3.15.0 x64 and create a
    virtual environment. Install the pinned dependencies with
    `python -m pip install -r requirements-build.txt`.
-3. In PowerShell run
+3. From the extracted application archive, open PowerShell in the app_source directory and run
    `./build_release.ps1 -FfmpegExe <audio-dir>/bin/ffmpeg.exe -FfmpegLicense <audio-dir>/COPYING.LGPLv2.1 -PythonExe <venv>/Scripts/python.exe`.
    The onedir result is `release_candidate/USUM OST Tool/`. The FFmpeg directory
    must contain ffprobe.exe and libmp3lame-0.dll alongside ffmpeg.exe.
 4. Launch `USUM OST Tool.exe` with `_internal` beside it. Choose authorized
-   input files, a title-map folder if desired, and a user-supplied cover.
+   input files, use the bundled title maps (or optionally select your own), and supply a cover image if desired.
 
 The build was tested on the installed Windows/MSYS2 environment. Toolchain
 versions and upstream source hashes are recorded in AUDIO_BUILD_AND_LICENSES.md
