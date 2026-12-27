@@ -25,7 +25,7 @@ A Windows application for converting BCSTM audio files from Pokémon Ultra Sun a
 - Title, artist, album, composer, genre, and track-number tags
 - Optional cover-art embedding from an available image
 
-To use track names, provide an authorized title-map folder containing jp.txt, en.txt, ko.txt, zh-CN.txt and zh-TW.txt and select it in the GUI. Title maps are not bundled. The GUI language and track-name language are separate settings. The selected track name is used for both the output filename and the title tag. A track without a translated title falls back to its Japanese title and is noted in the log.
+The five title maps (jp.txt, en.txt, ko.txt, zh-CN.txt and zh-TW.txt) contributed by motiti are bundled and detected automatically. You may optionally provide your own authorized title-map folder. The GUI language and track-name language are separate settings. The selected track name is used for both the output filename and the title tag. A track without a translated title falls back to its Japanese title and is noted in the log.
 
 ## Output location
 
