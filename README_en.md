@@ -1,5 +1,7 @@
 # USUM OST Tool V1.1
 
+**V1.1 correction (December 28, 2026):** Fixed automatic use of the five bundled track-name tables during conversion, the registered-track-only filter, and track-selection persistence.
+
 A Windows application for converting BCSTM audio from Pokémon Ultra Sun and Pokémon Ultra Moon into common audio formats with track names and metadata.
 
 ## System requirements
