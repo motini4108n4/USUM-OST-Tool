@@ -1,4 +1,6 @@
-# USUM OST Tool V1.1
+# USUM OST Tool V1.2
+
+V1.2：共通ネイティブDLLによる復号高速化。4並列の58曲ALAC変換は81.4秒→18.3秒（同一PC）。
 
 **V1.1 修正版（2026年12月28日）:** 同梱の5言語の曲名対応表が変換時に自動適用され、未登録曲を含めない設定では登録済みの曲だけが出力されるよう修正しました。曲の選択状態も保持されます。
 
@@ -60,6 +62,6 @@ UIアイコンの原画: [baronessfaron / PMDCollab SpriteCollab](https://github
 - [THIRD_PARTY.md](THIRD_PARTY.md)：第三者ライセンスとクレジット
 - [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md)：ビルド・再現手順
 - Windows x64配布ZIP内：`LICENSE`、`THIRD_PARTY.md`、`_internal/licenses/`にライセンス・通知を収録しています。
-- [対応ソース一式](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.1-source)：アプリおよび第三者コンポーネントのソース、ビルド資料。
+- [対応ソース一式](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.2-source)：アプリおよび第三者コンポーネントのソース、ビルド資料。
 
 ゲームの名称・商標・楽曲・画像等の権利は各権利者に帰属します。本ツールは非公式のファン制作物です。
