@@ -1,4 +1,6 @@
-# USUM OST Tool V1.1
+# USUM OST Tool V1.2
+
+V1.2: Shared native decoder; 58 ALAC tracks took 18.3 s instead of 81.4 s (four jobs, same PC).
 
 **V1.1 correction (December 28, 2026):** Fixed automatic use of the five bundled track-name tables during conversion, the registered-track-only filter, and track-selection persistence.
 
@@ -60,6 +62,6 @@ The original application code is licensed under GPL-3.0-or-later. Third-party so
 - [THIRD_PARTY.md](THIRD_PARTY.md): third-party license notices and credits
 - [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md): build and reproduction instructions
 - Inside the Windows x64 distribution ZIP: license texts and notices are included in `LICENSE`, `THIRD_PARTY.md`, and `_internal/licenses/`.
-- [Corresponding sources](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.1-source): application and third-party component sources and build materials.
+- [Corresponding sources](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.2-source): application and third-party component sources and build materials.
 
 Rights to game names, trademarks, music and images remain with their respective owners. This is an unofficial fan-made tool.
