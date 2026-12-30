@@ -1,4 +1,6 @@
-# USUM OST Tool V1.3
+# USUM OST Tool V1.3.1
+
+**V1.3.1:** FLACの標準DATEタグ（2017年）を追加し、従来のYEARは保持しました。他の形式や音声は変更していません。
 
 **V1.3（2026年12月30日）:** UIとメタデータ設定の整理、曲名修正、配布バイナリのビルドパス匿名化。
 
@@ -65,4 +67,4 @@
 非ループ曲（既存のワンショット扱いを含む）はフェードアウトせず、先頭・末尾の連続した無音が各1秒以上の場合だけ0.5秒を残して短縮します。曲中の無音・ループ曲の音声やループ境界は変更しません。無音判定は全チャンネルのPCM16ピーク±32以内（約-60.2 dBFS）です。全無音は保持します。
 
 
-[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.3 release](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.3.1 release](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3.1)

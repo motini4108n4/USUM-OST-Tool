@@ -1,4 +1,6 @@
-# USUM OST Tool V1.3
+# USUM OST Tool V1.3.1
+
+**V1.3.1:** Adds the standard FLAC DATE field (2017), retaining YEAR. Other formats and audio are unchanged.
 
 **V1.3 (December 30, 2026):** Updated interface and metadata settings, corrected title names, and normalized developer-specific build paths.
 
@@ -66,6 +68,6 @@ See [THIRD_PARTY.md](THIRD_PARTY.md), [LICENSE](LICENSE), and [LICENSE_SCOPE.md]
 Non-looping tracks (including the existing one-shot exceptions) never receive a fade. Continuous silence at either edge of at least one second is shortened to 0.5 seconds, using an all-channel PCM16 peak threshold of ±32 (about -60.2 dBFS). Internal silence, looping tracks, and loop boundaries are unchanged. Entirely silent files are preserved.
 
 
-[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.3 release](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.3.1 release](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3.1)
 
 

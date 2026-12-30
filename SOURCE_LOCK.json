@@ -1,28 +1,28 @@
 {
-  "release": "v1.3",
-  "release_url": "https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3",
-  "source": "Git commit tagged v1.3",
-  "candidate_source_archive_sha256": "ecb80c33c2e8e9f21b23103a9ea9a054278797a35f949c8f2f708b6aa8f5b531",
+  "release": "v1.3.1",
+  "release_url": "https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3.1",
+  "source": "Git commit tagged v1.3.1",
+  "candidate_source_archive_sha256": "c82064369ffc903a261ddfbd917a514a24a96dcc4321fee7001bf35b98521c8b",
   "assets": [
     {
-      "file": "USUM_OST_Tool_V1.3_Windows_x64.zip",
-      "sha256": "b7c9d31c7f00059be68b10655a2dc75a15566e91894f7c766cb62da3382a36fe",
-      "bytes": 23003951,
-      "url": "https://github.com/motini4108n4/USUM-OST-Tool/releases/download/v1.3/USUM_OST_Tool_V1.3_Windows_x64.zip",
+      "file": "USUM_OST_Tool_V1.3.1_Windows_x64.zip",
+      "sha256": "e259e3cac330f57fa2bff397a5a60555d2135ea61ba9f293de89414444833184",
+      "bytes": 23509802,
+      "url": "https://github.com/motini4108n4/USUM-OST-Tool/releases/download/v1.3.1/USUM_OST_Tool_V1.3.1_Windows_x64.zip",
       "role": "windows_runtime"
     },
     {
-      "file": "USUM_OST_Tool_V1.3_Audio_Corresponding_Source.zip",
+      "file": "USUM_OST_Tool_V1.3.1_Audio_Corresponding_Source.zip",
       "sha256": "a0a74ae2dffdd575156f7e0f63237fdcc3a930fb4359dd883571525ad8fdee58",
       "bytes": 44730283,
-      "url": "https://github.com/motini4108n4/USUM-OST-Tool/releases/download/v1.3/USUM_OST_Tool_V1.3_Audio_Corresponding_Source.zip",
+      "url": "https://github.com/motini4108n4/USUM-OST-Tool/releases/download/v1.3.1/USUM_OST_Tool_V1.3.1_Audio_Corresponding_Source.zip",
       "role": "corresponding_source"
     },
     {
-      "file": "USUM_OST_Tool_V1.3_ThirdParty_Python_Source.zip",
+      "file": "USUM_OST_Tool_V1.3.1_ThirdParty_Python_Source.zip",
       "sha256": "81b43495aaf931cc98c883ef48e81323f80fe306d472cfec64123e0fa0388f25",
       "bytes": 140847978,
-      "url": "https://github.com/motini4108n4/USUM-OST-Tool/releases/download/v1.3/USUM_OST_Tool_V1.3_ThirdParty_Python_Source.zip",
+      "url": "https://github.com/motini4108n4/USUM-OST-Tool/releases/download/v1.3.1/USUM_OST_Tool_V1.3.1_ThirdParty_Python_Source.zip",
       "role": "corresponding_source"
     }
   ]

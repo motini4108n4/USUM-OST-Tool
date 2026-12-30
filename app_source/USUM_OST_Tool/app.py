@@ -433,7 +433,7 @@ def parse_target_minutes(value):
 class App:
     def __init__(self, root):
         self.root = root
-        root.title("USUM OST Tool V1.3")
+        root.title("USUM OST Tool V1.3.1")
         root.geometry("1180x1000")
         root.minsize(970, 820)
         root.resizable(True, True)
@@ -488,7 +488,7 @@ class App:
                     side="left", padx=(0, 8))
             except Exception:
                 self.header_icon = None
-        ttk.Label(header, text="USUM OST Tool V1.3",
+        ttk.Label(header, text="USUM OST Tool V1.3.1",
                   font=("Segoe UI", 17, "bold")).pack(side="left")
 
         self.folder_var = tk.StringVar(value=default_input_folder())

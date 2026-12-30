@@ -28,6 +28,6 @@ claim. Do not distribute the development environment or user inputs.
 
 See PRIVACY_BUILD.md in the application source ZIP for the post-build source-path normalization and SHA256 verification. Keep the normalized FFmpeg, ffprobe and LAME files together.
 
-V1.3 sets the window title and header to V1.3 and embeds PE version 1.3.0.0 from app_source/build/version_info.txt.
+V1.3.1 sets the window title and header to V1.3.1 and embeds PE version 1.3.1.0 from app_source/build/version_info.txt.
 
 The V1.3 release was re-tested with both game editions in all four formats. Representative decoded PCM, metadata, geometry and file names match the reviewed V1.2 candidate after the version update.

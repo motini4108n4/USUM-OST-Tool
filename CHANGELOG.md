@@ -1,5 +1,10 @@
 # Changelog
 
+## V1.3.1
+
+- Adds the standard FLAC DATE field while retaining YEAR. Audio and other format tags are unchanged.
+
+
 ## V1.3
 
 - Unified the interface layout and composer/genre controls.

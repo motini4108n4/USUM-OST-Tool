@@ -1,6 +1,6 @@
-# Building from the v1.3 source tree
+# Building from the v1.3.1 source tree
 
-Use the Git tag [v1.3](https://github.com/motini4108n4/USUM-OST-Tool/tree/v1.3) for the matching application. The corresponding Windows runtime and third-party sources are available in the [v1.3 release](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3). Earlier release assets are unchanged.
+Use the Git tag [v1.3.1](https://github.com/motini4108n4/USUM-OST-Tool/tree/v1.3.1) for the matching application. The corresponding Windows runtime and third-party sources are available in the [v1.3.1 release](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3.1). Earlier release assets are unchanged.
 
 ## Obtain the matching assets
 
@@ -20,4 +20,4 @@ The documented build is a functional reproduction. Compiler versions and build t
 
 ## 対応ソース・ビルド
 
-このタグは配布した v1.3 のアプリソースと曲名対応表に対応します。上記の版別リリースから実行版と第三者対応ソースを取得し、SOURCE_LOCK.json / SHA256SUMS.txt の SHA-256 を確認してから展開してください。ソフトウェアと曲名表の来歴・ライセンスは README、THIRD_PARTY.md と各依存先の同梱通知を参照してください。配布バイナリと任意の環境で再ビルドしたバイナリの完全一致を保証するものではありません。
+このタグは配布した v1.3.1 のアプリソースと曲名対応表に対応します。上記の版別リリースから実行版と第三者対応ソースを取得し、SOURCE_LOCK.json / SHA256SUMS.txt の SHA-256 を確認してから展開してください。ソフトウェアと曲名表の来歴・ライセンスは README、THIRD_PARTY.md と各依存先の同梱通知を参照してください。配布バイナリと任意の環境で再ビルドしたバイナリの完全一致を保証するものではありません。

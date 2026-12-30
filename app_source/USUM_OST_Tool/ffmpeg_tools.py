@@ -321,6 +321,10 @@ def tag_file(path, tags, cover_bytes=None, cover_mime="image/png"):
         pic.mime = cover_mime
         pic.type = 3
         f.add_picture(pic)
+    # Preserve the existing YEAR field; Vorbis DATE is the standard release date.
+    if tags.get("year"):
+        tags = dict(tags)
+        tags["date"] = tags["year"]
     for key, value in tags.items():
         if key in ("artist", "album", "albumartist", "composer") and not value:
             f.pop(key, None)

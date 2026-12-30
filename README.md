@@ -1,4 +1,6 @@
-# USUM OST Tool V1.3
+# USUM OST Tool V1.3.1
+
+**V1.3.1:** FLACの標準DATEタグ（2017年）を追加し、従来のYEARは保持しました。他の形式や音声は変更していません。
 
 **V1.3（2026年12月30日）:** UI・メタデータ設定の整理、曲名修正、配布バイナリのビルドパス匿名化。
 
@@ -17,4 +19,4 @@
 [Licenses and credits](THIRD_PARTY.md) | [License scope](LICENSE_SCOPE.md) | [Build instructions](BUILD_AND_REPRODUCE.md)
 
 
-[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.3 release](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.3.1 release](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3.1)
