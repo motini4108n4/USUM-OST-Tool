@@ -1,18 +1,20 @@
-# USUM OST Tool V1.2
+# USUM OST Tool V1.3
 
-V1.2：共通ネイティブDLLによる復号高速化。4並列の58曲ALAC変換は81.4秒→18.3秒（同一PC）。
+**V1.3（2026年12月30日）:** UIとメタデータ設定の整理、曲名修正、配布バイナリのビルドパス匿名化。
+
+**V1.2（2026年12月29日）:** DSP-ADPCM復号処理を共通ネイティブDLLに移し、高速化しました。既定の並列数は4のままです。非ループ曲へのフェードアウト除外・前後の連続無音短縮、曲名表、タグ、ループ、設定を維持しています。
 
 **V1.1 修正版（2026年12月28日）:** 同梱の5言語の曲名対応表が変換時に自動適用され、未登録曲を含めない設定では登録済みの曲だけが出力されるよう修正しました。曲の選択状態も保持されます。
 
-『ポケットモンスター ウルトラサン・ウルトラムーン』のBCSTM音声を、曲名やタグ情報を付けて一般的な音声形式へ変換するWindows向けアプリです。
+『ポケットモンスター ウルトラサン・ウルトラムーン』のBCSTM音声を、曲名やタグ情報を付けて一般的な音声形式へ変換するWindowsアプリです。
 
 ## 動作環境
 
-- Windows 10以降、64ビット
+- Windows 10以降、64-bit
 
 ## 使い方
 
-1. 自分で吸い出したウルトラサンまたはウルトラムーンから、AzaharまたはNintendo 3DS実機でRomFSを抽出します。`(タイトルID)\data\sound` フォルダー内の`.bcstm`ファイルを任意の場所へコピーします。
+1. 自分で吸い出したウルトラサンまたはウルトラムーンから、AzaharまたはNintendo 3DS実機でROMFSを抽出します。(タイトルID)\data\soundフォルダー内の`.bcstm`ファイルを任意の場所へコピーします。
    - ウルトラサンのタイトルID: `00040000001B5000`
    - ウルトラムーンのタイトルID: `00040000001B5100`
 2. `USUM OST Tool.exe`と`_internal`フォルダーを同じ場所に置いたまま、EXEを起動します。
@@ -27,9 +29,11 @@ V1.2：共通ネイティブDLLによる復号高速化。4並列の58曲ALAC変
 - 手動ループ回数、または目標時間に合わせた自動ループ回数
 - ループのクロスフェードと並列変換
 - タイトル、アーティスト、アルバム、作曲者、ジャンル、トラック番号のタグ
+  - 作曲者の既定プリセットは作品全体の音楽担当4名（足立美奈子,一之瀬剛,増田順一,大賀智章／Minako Adachi,Go Ichinose,Junichi Masuda,Tomoaki Oga）です。なし・カスタム入力も選べます。ジャンルの初期値は表示言語を問わず Soundtrack です。
+  - 参考：[開発者ファンミーティング](https://www.4gamer.net/games/383/G038332/20180512011/)、[音楽担当クレジットの転記](https://docs.pokeamice.com/credits/usum/)。
 - 利用可能な画像を使ったカバーアートの埋め込み
 
-自分が作成した5言語の曲名対応表（jp.txt、en.txt、ko.txt、zh-CN.txt、zh-TW.txt）を同梱しています。GUIと曲名の言語は独立して設定でき、翻訳がない曲は日本語の曲名を使用します。
+自分が作成した曲名対応表（jp.txt、en.txt、ko.txt、zh-CN.txt、zh-TW.txt）を同梱しています。通常は追加設定不要です。利用可能な独自対応表を指定することもできます。GUI表示言語と曲名の言語は独立して設定できます。選択した曲名は出力ファイル名とTITLEタグに反映されます。翻訳がない曲は日本語の曲名を使用し、その結果をログに記録します。
 
 ## 出力先
 
@@ -42,26 +46,23 @@ V1.2：共通ネイティブDLLによる復号高速化。4並列の58曲ALAC変
 - 入力したBCSTMファイルは常に保持されます。一時変換ファイルはアプリが削除します。
 - 使用可能なカバー画像を選択すると、タグに埋め込まれます。画像が見つからない場合はカバーなしで出力します。カバー画像は同梱していません。
 - 設定はユーザーごとに`%APPDATA%\USUM OST Tool\settings.json`へ保存されます。
-- このアプリにはゲームデータ、変換済み楽曲は含まれません。自分で吸い出したファイルを用意してください。
-- 起動しない場合は [Microsoft Visual C++ x64 再頒布パッケージ](https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist) をインストールしてください。
+- ソフトにはゲームデータ、変換済み楽曲は含まれません。使用権を持つファイルをご自身で用意してください。
 
 ## クレジット
 
 コード: Codex, Qwen
 
-曲名設定、設定内容、修正など: もちち（motiti）
+曲名設定、設定内容、修正など: もちち/motiti
 
-UIアイコンの原画: [baronessfaron / PMDCollab SpriteCollab](https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0800/0003)（[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)）。自分でICOに変換・調整しました。
+## カバーアートと動作環境
+
+カバーアートは同梱していません。利用権限のある画像をご自身で用意し、ツール内で選択してください。起動しない場合は [Microsoft Visual C++ x64 再頒布パッケージ](https://learn.microsoft.com/ja-jp/cpp/windows/latest-supported-vc-redist) をインストールしてください。
 
 ## ライセンス
 
-アプリの自作コードは GPL-3.0-or-later です。第三者ソフトウェアや素材には各ライセンスが適用されます。
+[THIRD_PARTY.md](THIRD_PARTY.md)、[LICENSE](LICENSE)、[LICENSE_SCOPE.md](LICENSE_SCOPE.md)。ビルド手順は [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md) を参照。
 
-- [LICENSE](LICENSE)：アプリのライセンス本文
-- [LICENSE_SCOPE.md](LICENSE_SCOPE.md)：ライセンスの適用範囲
-- [THIRD_PARTY.md](THIRD_PARTY.md)：第三者ライセンスとクレジット
-- [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md)：ビルド・再現手順
-- Windows x64配布ZIP内：`LICENSE`、`THIRD_PARTY.md`、`_internal/licenses/`にライセンス・通知を収録しています。
-- [対応ソース一式](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.2-source)：アプリおよび第三者コンポーネントのソース、ビルド資料。
+非ループ曲（既存のワンショット扱いを含む）はフェードアウトせず、先頭・末尾の連続した無音が各1秒以上の場合だけ0.5秒を残して短縮します。曲中の無音・ループ曲の音声やループ境界は変更しません。無音判定は全チャンネルのPCM16ピーク±32以内（約-60.2 dBFS）です。全無音は保持します。
 
-ゲームの名称・商標・楽曲・画像等の権利は各権利者に帰属します。本ツールは非公式のファン制作物です。
+
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.3 release](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3)

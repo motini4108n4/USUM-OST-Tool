@@ -1,0 +1,115 @@
+001  bgm_mj_vs_norapoke.dspadpcm.wav -> 战斗！野生宝可梦.wav
+
+002  bgm_mj_vs_trainer.dspadpcm.wav -> 战斗！训练家.wav
+
+003  bgm_mj_e01.dspadpcm.wav -> 究极调查队的主题曲.wav
+
+004  bgm_mj_s01.dspadpcm.wav -> 阿罗拉摄影俱乐部.wav
+
+005  bgm_mj_s02.dspadpcm.wav -> 海滩.wav
+
+006  bgm_mj_sys02.dspadpcm.wav -> 巨翅飞鱼冲浪.wav
+
+007  bgm_nj_niji02.dspadpcm.wav -> 战斗！训练家（卡洛斯）.wav
+
+008  bgm_mj_vs07.dspadpcm.wav -> 战斗！究极调查队.wav
+
+009  bgm_mj_g01.dspadpcm.wav -> 关都之道馆.wav
+
+010  bgm_mj_s03.dspadpcm.wav -> 代理人对战.wav
+
+011  bgm_mj_ev5050_s.dspadpcm.wav -> 与奈克洛兹玛融合（索尔迦雷欧）.wav
+
+012  bgm_mj_ev5050_m.dspadpcm.wav -> 与奈克洛兹玛融合（露奈雅拉）.wav
+
+013  bgm_nj_e21.dspadpcm.wav -> UB-02登场！.wav
+
+014  bgm_mj_vs08.dspadpcm.wav -> 战斗！奈克洛兹玛（拂晓之翼／黄昏之鬃）.wav
+
+015  bgm_mj_sys01.dspadpcm.wav -> 究极空间跳跃骑行.wav
+
+016  bgm_mj_m01.dspadpcm.wav -> 究极大都会.wav
+
+017  bgm_mj_vs09.dspadpcm.wav -> 战斗！究极奈克洛兹玛.wav
+
+018  bgm_mj_ev5080_s.dspadpcm.wav -> 摆脱奈克洛兹玛（索尔迦雷欧）.wav
+
+019  bgm_mj_ev5080_m.dspadpcm.wav -> 摆脱奈克洛兹玛（露奈雅拉）.wav
+
+020  bgm_mj_m09.dspadpcm.wav -> 究极空间零地带.wav
+
+021  bgm_mj_m07.dspadpcm.wav -> 究极丛林.wav
+
+022  bgm_mj_m05.dspadpcm.wav -> 究极沙漠.wav
+
+023  bgm_mj_m04.dspadpcm.wav -> 究极峡谷.wav
+
+024  bgm_mj_m08.dspadpcm.wav -> 究极大厦.wav
+
+025  bgm_mj_m06.dspadpcm.wav -> 究极森林.wav
+
+026  bgm_mj_m03.dspadpcm.wav -> 究极发电厂.wav
+
+027  bgm_nj_niji03.dspadpcm.wav -> 战斗！四天王（合众）.wav
+
+028  bgm_nj_refre.dspadpcm.wav -> 战斗！冠军（神奥）.wav
+
+029  bgm_nj_niji04.dspadpcm.wav -> 满充的主题曲.wav
+
+030  bgm_nj_e15.dspadpcm.wav -> 战斗！莉拉.wav
+
+031  bgm_nj_niji05.dspadpcm.wav -> 战斗！阿克罗玛.wav
+
+032  bgm_mj_vs_champ.dspadpcm.wav -> 战斗！冠军哈乌.wav
+
+033  bgm_mj_e03.dspadpcm.wav -> 火箭队的占领.wav
+
+034  bgm_mj_e02.dspadpcm.wav -> 彩虹火箭队的城堡.wav
+
+035  bgm_mj_vsdivezone15.dspadpcm.wav -> 目光相遇！彩虹火箭队.wav
+
+036  bgm_mj_vs01.dspadpcm.wav -> 战斗！彩虹火箭队.wav
+
+037  bgm_mj_vs03.dspadpcm.wav -> 战斗！海洋队与熔岩队首领.wav
+
+038  bgm_mj_vs04.dspadpcm.wav -> 战斗！银河队首领.wav
+
+039  bgm_mj_vs05.dspadpcm.wav -> 战斗！等离子队首领.wav
+
+040  bgm_mj_vs06.dspadpcm.wav -> 战斗！闪焰队首领.wav
+
+041  bgm_mj_vs02.dspadpcm.wav -> 战斗！彩虹火箭队老大.wav
+
+042  bgm_mj_vsdivezone02.dspadpcm.wav -> 战斗！火焰鸟・闪电鸟・急冻鸟.wav
+
+043  bgm_mj_vsdivezone01.dspadpcm.wav -> 战斗！超梦.wav
+
+044  bgm_mj_vsdivezone08.dspadpcm.wav -> 战斗！雷公・炎帝・水君.wav
+
+045  bgm_mj_vsdivezone06.dspadpcm.wav -> 战斗！凤王.wav
+
+046  bgm_mj_vsdivezone07.dspadpcm.wav -> 战斗！洛奇亚.wav
+
+047  bgm_mj_vsdivezone05.dspadpcm.wav -> 战斗！雷吉洛克・雷吉艾斯・雷吉斯奇鲁.wav
+
+048  bgm_mj_vsdivezone03.dspadpcm.wav -> 战斗！拉帝欧斯・拉帝亚斯.wav
+
+049  bgm_mj_vsdivezone04.dspadpcm.wav -> 战斗！超古代宝可梦.wav
+
+050  bgm_mj_vsdivezone09.dspadpcm.wav -> 战斗！由克希・艾姆利多・亚克诺姆.wav
+
+051  bgm_mj_vsdivezone11.dspadpcm.wav -> 战斗！传说的宝可梦（神奥）.wav
+
+052  bgm_mj_vsdivezone10.dspadpcm.wav -> 战斗！帝牙卢卡・帕路奇亚.wav
+
+053  bgm_mj_vsdivezone12.dspadpcm.wav -> 战斗！骑拉帝纳.wav
+
+054  bgm_mj_vsdivezone13.dspadpcm.wav -> 战斗！传说的宝可梦（合众）.wav
+
+055  bgm_mj_vsdivezone14.dspadpcm.wav -> 战斗！捷克罗姆・莱希拉姆.wav
+
+056  bgm_mj_vsdivezone16.dspadpcm.wav -> 战斗！哲尔尼亚斯・伊裴尔塔尔.wav
+
+057  bgm_xy_vs_secret_01.dspadpcm.wav -> 战斗！世界锦标赛.wav
+
+058  bgm_mj_e04.dspadpcm.wav -> 未知（bgm_mj_e04）.wav

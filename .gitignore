@@ -1,0 +1,18 @@
+
+# Local build output and downloaded release assets
+__pycache__/
+*.py[cod]
+*.exe
+*.dll
+*.pdb
+*.obj
+*.o
+.venv/
+**/obj/
+**/bin/
+build_work/
+dist/
+release_assets/
+third_party/
+corresponding_source/
+app/vendor/desmume/

@@ -1,0 +1,3 @@
+The motiti-authored application code is GPL-3.0-or-later; see LICENSE. Third-party components retain their individual licenses and notices in THIRD_PARTY.md. The CC BY-NC 4.0 fan-contributed icon is separate artwork and not under the GPL. Underlying Pokemon character rights are not licensed by this statement. No cover artwork, games, or game audio are included. The title-map compilation is contributed by motiti for this release; this does not assert ownership of individual game or track names. The work is an unofficial noncommercial fan utility.
+
+V1.2 project source includes the native audio core under GPL-3.0-or-later; the original vgmstream license/copyright notice is retained. Source, build script and notices are provided in app_source/native/.

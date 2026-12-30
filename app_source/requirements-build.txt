@@ -1,0 +1,11 @@
+# Observed exact versions used by the reviewed Windows x64 build.
+# Python runtime: CPython 3.15.0 x64
+Pillow==13.0.0
+mutagen==1.48.1
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.9
+altgraph==0.17.5
+packaging==26.3
+pefile==2024.8.26
+pywin32-ctypes==0.2.3
+setuptools==84.2.1

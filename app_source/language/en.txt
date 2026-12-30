@@ -1,0 +1,115 @@
+001  bgm_mj_vs_norapoke.dspadpcm.wav -> Battle! (Wild Pokémon).wav
+
+002  bgm_mj_vs_trainer.dspadpcm.wav -> Battle! (Trainer).wav
+
+003  bgm_mj_e01.dspadpcm.wav -> Ultra Recon Squad Theme.wav
+
+004  bgm_mj_s01.dspadpcm.wav -> Alola Photo Club.wav
+
+005  bgm_mj_s02.dspadpcm.wav -> Beach Spot.wav
+
+006  bgm_mj_sys02.dspadpcm.wav -> Mantine Surf.wav
+
+007  bgm_nj_niji02.dspadpcm.wav -> Battle! (Trainer - Kalos).wav
+
+008  bgm_mj_vs07.dspadpcm.wav -> Battle! (Ultra Recon Squad).wav
+
+009  bgm_mj_g01.dspadpcm.wav -> Kantonian Gym.wav
+
+010  bgm_mj_s03.dspadpcm.wav -> Battle Agency.wav
+
+011  bgm_mj_ev5050_s.dspadpcm.wav -> Necrozma Fuses with Solgaleo.wav
+
+012  bgm_mj_ev5050_m.dspadpcm.wav -> Necrozma Fuses with Lunala.wav
+
+013  bgm_nj_e21.dspadpcm.wav -> UB-02 Appears!.wav
+
+014  bgm_mj_vs08.dspadpcm.wav -> Battle! (Dawn Wings / Dusk Mane Necrozma).wav
+
+015  bgm_mj_sys01.dspadpcm.wav -> Ultra Warp Ride.wav
+
+016  bgm_mj_m01.dspadpcm.wav -> Ultra Megalopolis.wav
+
+017  bgm_mj_vs09.dspadpcm.wav -> Battle! (Ultra Necrozma).wav
+
+018  bgm_mj_ev5080_s.dspadpcm.wav -> Solgaleo Freed from Necrozma.wav
+
+019  bgm_mj_ev5080_m.dspadpcm.wav -> Lunala Freed from Necrozma.wav
+
+020  bgm_mj_m09.dspadpcm.wav -> Ultra Space Wilds.wav
+
+021  bgm_mj_m07.dspadpcm.wav -> Ultra Jungle.wav
+
+022  bgm_mj_m05.dspadpcm.wav -> Ultra Desert.wav
+
+023  bgm_mj_m04.dspadpcm.wav -> Ultra Crater.wav
+
+024  bgm_mj_m08.dspadpcm.wav -> Ultra Ruin.wav
+
+025  bgm_mj_m06.dspadpcm.wav -> Ultra Forest.wav
+
+026  bgm_mj_m03.dspadpcm.wav -> Ultra Plant.wav
+
+027  bgm_nj_niji03.dspadpcm.wav -> Battle! (Elite Four - Unova).wav
+
+028  bgm_nj_refre.dspadpcm.wav -> Battle! (Champion - Sinnoh).wav
+
+029  bgm_nj_niji04.dspadpcm.wav -> Wally's Theme.wav
+
+030  bgm_nj_e15.dspadpcm.wav -> Battle! (Anabel).wav
+
+031  bgm_nj_niji05.dspadpcm.wav -> Battle! (Colress).wav
+
+032  bgm_mj_vs_champ.dspadpcm.wav -> Battle! (Champion Hau).wav
+
+033  bgm_mj_e03.dspadpcm.wav -> Team Rocket's Takeover.wav
+
+034  bgm_mj_e02.dspadpcm.wav -> Team Rainbow Rocket's Castle.wav
+
+035  bgm_mj_vsdivezone15.dspadpcm.wav -> Trainers' Eyes Meet (Team Rainbow Rocket).wav
+
+036  bgm_mj_vs01.dspadpcm.wav -> Battle! (Team Rainbow Rocket).wav
+
+037  bgm_mj_vs03.dspadpcm.wav -> Battle! (Team Aqua / Team Magma Leaders).wav
+
+038  bgm_mj_vs04.dspadpcm.wav -> Battle! (Team Galactic Boss).wav
+
+039  bgm_mj_vs05.dspadpcm.wav -> Battle! (Team Plasma Boss).wav
+
+040  bgm_mj_vs06.dspadpcm.wav -> Battle! (Team Flare Boss).wav
+
+041  bgm_mj_vs02.dspadpcm.wav -> Battle! (Team Rainbow Rocket Boss).wav
+
+042  bgm_mj_vsdivezone02.dspadpcm.wav -> Battle! (Moltres / Zapdos / Articuno).wav
+
+043  bgm_mj_vsdivezone01.dspadpcm.wav -> Battle! (Mewtwo).wav
+
+044  bgm_mj_vsdivezone08.dspadpcm.wav -> Battle! (Raikou / Entei / Suicune).wav
+
+045  bgm_mj_vsdivezone06.dspadpcm.wav -> Battle! (Ho-Oh).wav
+
+046  bgm_mj_vsdivezone07.dspadpcm.wav -> Battle! (Lugia).wav
+
+047  bgm_mj_vsdivezone05.dspadpcm.wav -> Battle! (Regirock / Regice / Registeel).wav
+
+048  bgm_mj_vsdivezone03.dspadpcm.wav -> Battle! (Latios / Latias).wav
+
+049  bgm_mj_vsdivezone04.dspadpcm.wav -> Battle! (Super-Ancient Pokémon).wav
+
+050  bgm_mj_vsdivezone09.dspadpcm.wav -> Battle! (Uxie / Mesprit / Azelf).wav
+
+051  bgm_mj_vsdivezone11.dspadpcm.wav -> Battle! (Legendary Pokémon - Sinnoh).wav
+
+052  bgm_mj_vsdivezone10.dspadpcm.wav -> Battle! (Dialga / Palkia).wav
+
+053  bgm_mj_vsdivezone12.dspadpcm.wav -> Battle! (Giratina).wav
+
+054  bgm_mj_vsdivezone13.dspadpcm.wav -> Battle! (Legendary Pokémon - Unova).wav
+
+055  bgm_mj_vsdivezone14.dspadpcm.wav -> Battle! (Zekrom / Reshiram).wav
+
+056  bgm_mj_vsdivezone16.dspadpcm.wav -> Battle! (Xerneas / Yveltal).wav
+
+057  bgm_xy_vs_secret_01.dspadpcm.wav -> Battle! (World Championships).wav
+
+058  bgm_mj_e04.dspadpcm.wav -> Unknown (bgm_mj_e04).wav

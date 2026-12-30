@@ -1,6 +1,6 @@
 # Audio runtime build and notices
 
-The candidate bundles locally built FFmpeg 9.1 and ffprobe as separate
+The release bundles locally built FFmpeg 9.1 and ffprobe as separate
 processes, with a replaceable libmp3lame-0.dll next to them. The FFmpeg
 configuration disables GPL, nonfree, networking, autodetection, assembly and
 unneeded codecs. FFmpeg reports LGPL-2.1-or-later. LAME 3.100 is distributed
@@ -44,3 +44,7 @@ DLLs. The final PyInstaller package omits Microsoft runtime DLLs; users may inst
 The application build uses build_release.ps1 with the generated
 bin/ffmpeg.exe and audio_source/COPYING.LGPLv2.1. Keep ffprobe.exe and the
 LAME DLL next to ffmpeg.exe. See THIRD_PARTY.md and LICENSE_SCOPE.md for license and asset notes.
+
+## Distribution path normalization
+
+The release uses the normalized audio binaries. See PRIVACY_BUILD.md and privacy-binaries.json in the application source package and the corresponding audio source for reproducibility.

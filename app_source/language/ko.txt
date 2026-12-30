@@ -1,0 +1,115 @@
+001  bgm_mj_vs_norapoke.dspadpcm.wav -> 전투! 야생 포켓몬.wav
+
+002  bgm_mj_vs_trainer.dspadpcm.wav -> 전투! 트레이너.wav
+
+003  bgm_mj_e01.dspadpcm.wav -> 울트라조사대의 테마.wav
+
+004  bgm_mj_s01.dspadpcm.wav -> 알로라포토클럽.wav
+
+005  bgm_mj_s02.dspadpcm.wav -> 해변.wav
+
+006  bgm_mj_sys02.dspadpcm.wav -> 만타인서핑.wav
+
+007  bgm_nj_niji02.dspadpcm.wav -> 전투! 트레이너(칼로스).wav
+
+008  bgm_mj_vs07.dspadpcm.wav -> 전투! 울트라조사대.wav
+
+009  bgm_mj_g01.dspadpcm.wav -> 체육관오브관동.wav
+
+010  bgm_mj_s03.dspadpcm.wav -> 배틀에이전트.wav
+
+011  bgm_mj_ev5050_s.dspadpcm.wav -> 네크로즈마와의 융합(솔가레오).wav
+
+012  bgm_mj_ev5050_m.dspadpcm.wav -> 네크로즈마와의 융합(루나아라).wav
+
+013  bgm_nj_e21.dspadpcm.wav -> UB-02 등장!.wav
+
+014  bgm_mj_vs08.dspadpcm.wav -> 전투! 네크로즈마(새벽의 날개·황혼의 갈기).wav
+
+015  bgm_mj_sys01.dspadpcm.wav -> 울트라워프라이드.wav
+
+016  bgm_mj_m01.dspadpcm.wav -> 울트라메가로폴리스.wav
+
+017  bgm_mj_vs09.dspadpcm.wav -> 전투! 울트라네크로즈마.wav
+
+018  bgm_mj_ev5080_s.dspadpcm.wav -> 네크로즈마로부터의 해방(솔가레오).wav
+
+019  bgm_mj_ev5080_m.dspadpcm.wav -> 네크로즈마로부터의 해방(루나아라).wav
+
+020  bgm_mj_m09.dspadpcm.wav -> 울트라스페이스제로.wav
+
+021  bgm_mj_m07.dspadpcm.wav -> 울트라정글.wav
+
+022  bgm_mj_m05.dspadpcm.wav -> 울트라데저트.wav
+
+023  bgm_mj_m04.dspadpcm.wav -> 울트라밸리.wav
+
+024  bgm_mj_m08.dspadpcm.wav -> 울트라빌딩.wav
+
+025  bgm_mj_m06.dspadpcm.wav -> 울트라포레스트.wav
+
+026  bgm_mj_m03.dspadpcm.wav -> 울트라플랜트.wav
+
+027  bgm_nj_niji03.dspadpcm.wav -> 전투! 사천왕(하나).wav
+
+028  bgm_nj_refre.dspadpcm.wav -> 전투! 챔피언(신오).wav
+
+029  bgm_nj_niji04.dspadpcm.wav -> 민진의 테마.wav
+
+030  bgm_nj_e15.dspadpcm.wav -> 전투! 리라.wav
+
+031  bgm_nj_niji05.dspadpcm.wav -> 전투! 아크로마.wav
+
+032  bgm_mj_vs_champ.dspadpcm.wav -> 전투! 챔피언 하우.wav
+
+033  bgm_mj_e03.dspadpcm.wav -> 로켓단의 점거.wav
+
+034  bgm_mj_e02.dspadpcm.wav -> 레인보우로켓단의 성.wav
+
+035  bgm_mj_vsdivezone15.dspadpcm.wav -> 시선! 레인보우로켓단.wav
+
+036  bgm_mj_vs01.dspadpcm.wav -> 전투! 레인보우로켓단.wav
+
+037  bgm_mj_vs03.dspadpcm.wav -> 전투! 아쿠아단·마그마단 리더.wav
+
+038  bgm_mj_vs04.dspadpcm.wav -> 전투! 갤럭시단 보스.wav
+
+039  bgm_mj_vs05.dspadpcm.wav -> 전투! 플라스마단 보스.wav
+
+040  bgm_mj_vs06.dspadpcm.wav -> 전투! 플레어단 보스.wav
+
+041  bgm_mj_vs02.dspadpcm.wav -> 전투! 레인보우로켓단 보스.wav
+
+042  bgm_mj_vsdivezone02.dspadpcm.wav -> 전투! 파이어·썬더·프리져.wav
+
+043  bgm_mj_vsdivezone01.dspadpcm.wav -> 전투! 뮤츠.wav
+
+044  bgm_mj_vsdivezone08.dspadpcm.wav -> 전투! 라이코·앤테이·스이쿤.wav
+
+045  bgm_mj_vsdivezone06.dspadpcm.wav -> 전투! 칠색조.wav
+
+046  bgm_mj_vsdivezone07.dspadpcm.wav -> 전투! 루기아.wav
+
+047  bgm_mj_vsdivezone05.dspadpcm.wav -> 전투! 레지락·레지아이스·레지스틸.wav
+
+048  bgm_mj_vsdivezone03.dspadpcm.wav -> 전투! 라티오스·라티아스.wav
+
+049  bgm_mj_vsdivezone04.dspadpcm.wav -> 전투! 초고대 포켓몬.wav
+
+050  bgm_mj_vsdivezone09.dspadpcm.wav -> 전투! 유크시·엠라이트·아그놈.wav
+
+051  bgm_mj_vsdivezone11.dspadpcm.wav -> 전투! 전설의 포켓몬(신오).wav
+
+052  bgm_mj_vsdivezone10.dspadpcm.wav -> 전투! 디아루가·펄기아.wav
+
+053  bgm_mj_vsdivezone12.dspadpcm.wav -> 전투! 기라티나.wav
+
+054  bgm_mj_vsdivezone13.dspadpcm.wav -> 전투! 전설의 포켓몬(하나).wav
+
+055  bgm_mj_vsdivezone14.dspadpcm.wav -> 전투! 제크로무·레시라무.wav
+
+056  bgm_mj_vsdivezone16.dspadpcm.wav -> 전투! 제르네아스·이벨타르.wav
+
+057  bgm_xy_vs_secret_01.dspadpcm.wav -> 전투! 월드챔피언십.wav
+
+058  bgm_mj_e04.dspadpcm.wav -> 불명(bgm_mj_e04).wav

@@ -1,0 +1,115 @@
+﻿001  bgm_mj_vs_norapoke.dspadpcm.wav -> 戦闘! 野生ポケモン.wav
+
+002  bgm_mj_vs_trainer.dspadpcm.wav -> 戦闘! トレーナー.wav
+
+003  bgm_mj_e01.dspadpcm.wav -> ウルトラ調査隊のテーマ.wav
+
+004  bgm_mj_s01.dspadpcm.wav -> フォトクラブ.wav
+
+005  bgm_mj_s02.dspadpcm.wav -> ビーチ.wav
+
+006  bgm_mj_sys02.dspadpcm.wav -> マンタインサーフ.wav
+
+007  bgm_nj_niji02.dspadpcm.wav -> 戦闘! トレーナー(カロス).wav
+
+008  bgm_mj_vs07.dspadpcm.wav -> 戦闘! ウルトラ調査隊.wav
+
+009  bgm_mj_g01.dspadpcm.wav -> ジムオブカントー.wav
+
+010  bgm_mj_s03.dspadpcm.wav -> バトルエージェント.wav
+
+011  bgm_mj_ev5050_s.dspadpcm.wav -> ネクロズマとの融合(ソルガレオ).wav
+
+012  bgm_mj_ev5050_m.dspadpcm.wav -> ネクロズマとの融合(ルナアーラ).wav
+
+013  bgm_nj_e21.dspadpcm.wav -> UB-02登場!.wav
+
+014  bgm_mj_vs08.dspadpcm.wav -> 戦闘! ネクロズマ(あかつきのつばさ・たそがれのたてがみ).wav
+
+015  bgm_mj_sys01.dspadpcm.wav -> ウルトラワープライド.wav
+
+016  bgm_mj_m01.dspadpcm.wav -> ウルトラメガロポリス.wav
+
+017  bgm_mj_vs09.dspadpcm.wav -> 戦闘! ウルトラネクロズマ.wav
+
+018  bgm_mj_ev5080_s.dspadpcm.wav -> ネクロズマからの解放(ソルガレオ).wav
+
+019  bgm_mj_ev5080_m.dspadpcm.wav -> ネクロズマからの解放(ルナアーラ).wav
+
+020  bgm_mj_m09.dspadpcm.wav -> ウルトラスペースゼロ.wav
+
+021  bgm_mj_m07.dspadpcm.wav -> ウルトラジャングル.wav
+
+022  bgm_mj_m05.dspadpcm.wav -> ウルトラデザート.wav
+
+023  bgm_mj_m04.dspadpcm.wav -> ウルトラバレー.wav
+
+024  bgm_mj_m08.dspadpcm.wav -> ウルトラビルディング.wav
+
+025  bgm_mj_m06.dspadpcm.wav -> ウルトラフォレスト.wav
+
+026  bgm_mj_m03.dspadpcm.wav -> ウルトラプラント.wav
+
+027  bgm_nj_niji03.dspadpcm.wav -> 戦闘! 四天王(イッシュ).wav
+
+028  bgm_nj_refre.dspadpcm.wav -> 戦闘! チャンピオン(シンオウ).wav
+
+029  bgm_nj_niji04.dspadpcm.wav -> ミツルのテーマ.wav
+
+030  bgm_nj_e15.dspadpcm.wav -> 戦闘! リラ.wav
+
+031  bgm_nj_niji05.dspadpcm.wav -> 戦闘! アクロマ.wav
+
+032  bgm_mj_vs_champ.dspadpcm.wav -> 戦闘! チャンピオンハウ.wav
+
+033  bgm_mj_e03.dspadpcm.wav -> ロケット団の占拠.wav
+
+034  bgm_mj_e02.dspadpcm.wav -> レインボーロケット団の城.wav
+
+035  bgm_mj_vsdivezone15.dspadpcm.wav -> 視線! レインボーロケット団.wav
+
+036  bgm_mj_vs01.dspadpcm.wav -> 戦闘! レインボーロケット団.wav
+
+037  bgm_mj_vs03.dspadpcm.wav -> 戦闘! アクア団・マグマ団のリーダー.wav
+
+038  bgm_mj_vs04.dspadpcm.wav -> 戦闘! ギンガ団のリーダー.wav
+
+039  bgm_mj_vs05.dspadpcm.wav -> 戦闘! プラズマ団のリーダー.wav
+
+040  bgm_mj_vs06.dspadpcm.wav -> 戦闘! フレア団のリーダー.wav
+
+041  bgm_mj_vs02.dspadpcm.wav -> 戦闘! レインボーロケット団ボス.wav
+
+042  bgm_mj_vsdivezone02.dspadpcm.wav -> 戦闘! ファイヤー・サンダー・フリーザー.wav
+
+043  bgm_mj_vsdivezone01.dspadpcm.wav -> 戦闘! ミュウツー.wav
+
+044  bgm_mj_vsdivezone08.dspadpcm.wav -> 戦闘! ライコウ・エンテイ・スイクン.wav
+
+045  bgm_mj_vsdivezone06.dspadpcm.wav -> 戦闘! ホウオウ.wav
+
+046  bgm_mj_vsdivezone07.dspadpcm.wav -> 戦闘! ルギア.wav
+
+047  bgm_mj_vsdivezone05.dspadpcm.wav -> 戦闘! レジロック・レジアイス・レジスチル.wav
+
+048  bgm_mj_vsdivezone03.dspadpcm.wav -> 戦闘! ラティオス・ラティアス.wav
+
+049  bgm_mj_vsdivezone04.dspadpcm.wav -> 戦闘! 超古代ポケモン.wav
+
+050  bgm_mj_vsdivezone09.dspadpcm.wav -> 戦闘! ユクシー・エムリット・アグノム.wav
+
+051  bgm_mj_vsdivezone11.dspadpcm.wav -> 戦闘! 伝説のポケモン(シンオウ).wav
+
+052  bgm_mj_vsdivezone10.dspadpcm.wav -> 戦闘! ディアルガ・パルキア.wav
+
+053  bgm_mj_vsdivezone12.dspadpcm.wav -> 戦闘! ギラティナ.wav
+
+054  bgm_mj_vsdivezone13.dspadpcm.wav -> 戦闘! 伝説のポケモン(イッシュ).wav
+
+055  bgm_mj_vsdivezone14.dspadpcm.wav -> 戦闘! ゼクロム・レシラム.wav
+
+056  bgm_mj_vsdivezone16.dspadpcm.wav -> 戦闘! ゼルネアス・イベルタル.wav
+
+057  bgm_xy_vs_secret_01.dspadpcm.wav -> 戦闘! ワールドチャンピオンシップス.wav
+
+058  bgm_mj_e04.dspadpcm.wav -> 不明(bgm_mj_e04).wav

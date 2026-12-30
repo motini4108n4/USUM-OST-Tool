@@ -18,6 +18,8 @@ source package and `_internal/licenses` in the Windows package. The separate
 Python source archive contains versioned sources and vgmstream references.
 See BUILD_AND_REPRODUCE.md and AUDIO_BUILD_AND_LICENSES.md for provenance and build notes.
 
+V1.2 also contains `pmd_audio_core.dll`, a project-authored native implementation of the existing vgmstream-derived DSP recurrence (GPL-3.0-or-later, retaining the original vgmstream permission notice). Corresponding C source/header, build script and license notices are in `app_source/native/` in the tagged repository source; the runtime license notices are in `_internal/licenses/`. The native core is built using GCC/MSYS2 UCRT64 as above, depending on the Windows system Kernel32/UCRT only. No external audio libraries are newly bundled.
+
 
 ## Icon / UI sprite
 

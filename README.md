@@ -1,8 +1,12 @@
-# USUM OST Tool V1.2
+# USUM OST Tool V1.3
 
-V1.2：共通ネイティブDLLによる復号高速化。4並列の58曲ALAC変換は81.4秒→18.3秒（同一PC）。
+**V1.3（2026年12月30日）:** UI・メタデータ設定の整理、曲名修正、配布バイナリのビルドパス匿名化。
 
-V1.2: Shared native decoder; 58 ALAC tracks took 18.3 s instead of 81.4 s (four jobs, same PC).
+**V1.3 (December 30, 2026):** Updated UI and metadata settings, corrected title names, and normalized developer-specific binary build paths.
+
+**V1.2（2026年12月29日）:** DSP-ADPCM復号処理を共通ネイティブDLLに移し、高速化しました。既定の並列数は4のままです。非ループ曲へのフェードアウト除外・前後の連続無音短縮、曲名表、タグ、ループ、設定は従来通りです。
+
+**V1.2 (December 29, 2026):** DSP-ADPCM decoding now uses a shared native audio-core DLL for faster conversion. The default remains four parallel workers. The non-loop fade exclusion and edge-silence policy, track-name maps, tags, loop processing, and settings are unchanged.
 
 **V1.1 修正版（2026年12月28日）:** 同梱の5言語の曲名対応表が変換時に自動適用され、未登録曲を含めない設定では登録済みの曲だけが出力されるよう修正しました。曲の選択状態も保持されます。
 
@@ -12,7 +16,5 @@ V1.2: Shared native decoder; 58 ALAC tracks took 18.3 s instead of 81.4 s (four 
 
 [Licenses and credits](THIRD_PARTY.md) | [License scope](LICENSE_SCOPE.md) | [Build instructions](BUILD_AND_REPRODUCE.md)
 
-## ダウンロード / Download
 
-- [Windows x64 (通常利用はこちら / Windows app)](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.2)
-- [対応ソース一式とSHA-256 / Corresponding sources and checksums](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.2-source)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.3 release](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3)

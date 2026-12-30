@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.spec.bak
+build_work/
+release_candidate/
+dist/
+*.log
+*.wav
+*.bcstm
+*.m4a
+*.mp3
+*.flac
+*.zip

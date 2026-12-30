@@ -1,10 +1,12 @@
-# USUM OST Tool V1.2
+# USUM OST Tool V1.3
 
-V1.2: Shared native decoder; 58 ALAC tracks took 18.3 s instead of 81.4 s (four jobs, same PC).
+**V1.3 (December 30, 2026):** Updated interface and metadata settings, corrected title names, and normalized developer-specific build paths.
+
+**V1.2 (December 29, 2026):** DSP-ADPCM decoding now uses a shared native audio-core DLL for faster conversion. The default remains four parallel workers. The non-loop fade exclusion and edge-silence policy, track-name maps, tags, loop processing, and settings are retained.
 
 **V1.1 correction (December 28, 2026):** Fixed automatic use of the five bundled track-name tables during conversion, the registered-track-only filter, and track-selection persistence.
 
-A Windows application for converting BCSTM audio from Pokémon Ultra Sun and Pokémon Ultra Moon into common audio formats with track names and metadata.
+A Windows application for converting BCSTM audio files from Pokémon Ultra Sun and Pokémon Ultra Moon into common audio formats with track names and metadata.
 
 ## System requirements
 
@@ -12,56 +14,58 @@ A Windows application for converting BCSTM audio from Pokémon Ultra Sun and Pok
 
 ## How to use
 
-1. Extract the RomFS from your own dumped copy of Pokémon Ultra Sun or Pokémon Ultra Moon using Azahar or a Nintendo 3DS. Copy the `.bcstm` files from `(Title ID)\data\sound` to a folder of your choice.
+1. From your own legally obtained copy of Pokémon Ultra Sun or Pokémon Ultra Moon, extract the ROMFS with Azahar or a Nintendo 3DS. Copy the `.bcstm` files in `(Title ID)\data\sound` to a folder of your choice.
    - Ultra Sun title ID: `00040000001B5000`
    - Ultra Moon title ID: `00040000001B5100`
-2. Keep `USUM OST Tool.exe` and the `_internal` folder together, then launch the EXE.
+2. Keep `USUM OST Tool.exe` and its `_internal` folder together, then launch the EXE.
 3. Select the folder containing the source `.bcstm` files.
-4. Choose Ultra Sun or Ultra Moon, then set the output format, GUI language, track-name language, track selection, loop options, target playback duration, crossfade, parallel worker count, metadata, and cover art.
-5. Start conversion. You can stop a batch in progress from the application.
+4. Choose Ultra Sun or Ultra Moon. Set the output format, GUI language, track-name language, track selection, loop options, target duration, crossfade, parallel worker count, metadata, and cover-art options as needed.
+5. Start conversion. You can stop an active batch from the application.
 
-## Conversion and metadata
+## Supported conversion and metadata
 
 - WAV, MP3, ALAC, and FLAC output
-- Five GUI and track-name languages
+- Five GUI languages and five independent track-name languages
 - Manual loop count or automatic loop count based on a target duration
-- Loop crossfade and parallel conversion
-- Title, artist, album, composer, genre, and track number tags
-- Cover art embedding from a usable image
+- Optional loop crossfade and parallel conversion
+- Title, artist, album, composer, genre, and track-number tags
+  - The composer presets list the four game-wide music staff members (Minako Adachi,Go Ichinose,Junichi Masuda,Tomoaki Oga), with None and Custom options available. The initial genre is Soundtrack in every UI language.
+  - References: [developer fan meeting](https://www.4gamer.net/games/383/G038332/20180512011/) and [transcribed game credits](https://docs.pokeamice.com/credits/usum/).
+- Optional cover-art embedding from an available image
 
-I have included the five track-name tables (jp.txt, en.txt, ko.txt, zh-CN.txt, zh-TW.txt) that I compiled. GUI language and track-name language can be selected independently. Tracks without a translated title use their Japanese title.
+The five title maps (jp.txt, en.txt, ko.txt, zh-CN.txt and zh-TW.txt) that I compiled are bundled and detected automatically. You may optionally provide your own authorized title-map folder. The GUI language and track-name language are separate settings. The selected track name is used for both the output filename and the title tag. A track without a translated title falls back to its Japanese title and is noted in the log.
 
 ## Output location
 
-The application creates an `output` folder in the selected output parent folder and saves converted files there. By default, the parent is the folder containing the EXE. You can select another parent folder using the GUI button. Logs are saved in the `logs` folder beside the EXE.
+The application creates an `output` folder inside the selected output-parent folder. The default parent is the folder containing the EXE. You can choose another parent folder in the GUI. Logs are saved in a `logs` folder beside the EXE.
 
 ## Additional notes
 
-- The registered tracks are BGM introduced in Ultra Sun and Ultra Moon or BGM not included in the official Pokémon Sun & Moon Super Music Collection soundtrack.
-- Choose whether to include tracks without registered titles in a batch using the corresponding setting.
-- Input BCSTM files are always retained. The application removes temporary conversion files.
-- When you select a usable cover image, it is embedded in the metadata. If the image is unavailable, the output has no cover. Cover images are not included.
-- Settings are saved per user in `%APPDATA%\USUM OST Tool\settings.json`.
-- The application contains no game data or converted music. Provide your own files that you are authorized to use.
-- If the application does not start, install the [Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
+- Registered track names cover BGM introduced in Ultra Sun and Ultra Moon and BGM absent from the official "Pokémon Sun & Moon Super Music Complete" soundtrack.
+- The setting for tracks without a registered title controls whether those tracks are included in a batch.
+- Input BCSTM files are always kept. Temporary conversion files are cleaned up by the application.
+- Cover art is embedded when a usable image is selected. If no image is available, the output has no cover image. Cover art is not bundled.
+- Settings are saved per user under `%APPDATA%\USUM OST Tool\settings.json`.
+- The application package does not include game files, extracted audio, or converted music. Users must provide files they are authorized to use.
 
 ## Credits
 
 Code: Codex, Qwen
 
-Track naming, configuration, fixes, and other adjustments: もちち (motiti)
+Track naming, configuration, fixes, and other adjustments: もちち/motiti (Tw: @motini4108n4)
 
-Original UI icon sprite: [baronessfaron / PMDCollab SpriteCollab](https://github.com/PMDCollab/SpriteCollab/tree/master/sprite/0800/0003) ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)). I converted and adjusted the sprite into an ICO.
+
+## Artwork and dependencies
+
+Cover artwork is not included. Please prepare your own image that you are authorized to use, and select it in the application. If the app does not start, install the [official Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
 
 ## Licenses
 
-The original application code is licensed under GPL-3.0-or-later. Third-party software and materials are subject to their respective licenses.
+See [THIRD_PARTY.md](THIRD_PARTY.md), [LICENSE](LICENSE), and [LICENSE_SCOPE.md](LICENSE_SCOPE.md). Build instructions: [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md).
 
-- [LICENSE](LICENSE): application license text
-- [LICENSE_SCOPE.md](LICENSE_SCOPE.md): license scope
-- [THIRD_PARTY.md](THIRD_PARTY.md): third-party license notices and credits
-- [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md): build and reproduction instructions
-- Inside the Windows x64 distribution ZIP: license texts and notices are included in `LICENSE`, `THIRD_PARTY.md`, and `_internal/licenses/`.
-- [Corresponding sources](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.2-source): application and third-party component sources and build materials.
+Non-looping tracks (including the existing one-shot exceptions) never receive a fade. Continuous silence at either edge of at least one second is shortened to 0.5 seconds, using an all-channel PCM16 peak threshold of ±32 (about -60.2 dBFS). Internal silence, looping tracks, and loop boundaries are unchanged. Entirely silent files are preserved.
 
-Rights to game names, trademarks, music and images remain with their respective owners. This is an unofficial fan-made tool.
+
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.3 release](https://github.com/motini4108n4/USUM-OST-Tool/releases/tag/v1.3)
+
+

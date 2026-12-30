@@ -1,0 +1,23 @@
+[
+  {
+    "file": "_internal\\ffmpeg\\bin\\ffmpeg.exe",
+    "bytes": 2596352,
+    "paths_redacted": 105,
+    "original_sha256": "b14275c6bd7d06afa3ccb0a7fc76dca7d252b4a96ebbcbaa0133545acb5eda99",
+    "sha256": "605e0ce90bf3231217ba324b242c20a8fc0ca968d10e61447ee870affc8fa025"
+  },
+  {
+    "file": "_internal\\ffmpeg\\bin\\ffprobe.exe",
+    "bytes": 2365440,
+    "paths_redacted": 96,
+    "original_sha256": "6e52d4d22b58bb94a7325dd28468dbbb9c84fb804ff14cd2c799ab543902fcbd",
+    "sha256": "7d7d1d901d3cccdc6ff360120b68c7dfcf7e32851641377513d0a9112c313518"
+  },
+  {
+    "file": "_internal\\ffmpeg\\bin\\libmp3lame-0.dll",
+    "bytes": 400190,
+    "paths_redacted": 16,
+    "original_sha256": "35c5e8d47ef0274c071c5ad929da6a89d247c2c6e9255768068b66667aa4be2c",
+    "sha256": "f083eed5ebb9a13fb009424deba3646b80e988487d10a2139ebada6626599fdc"
+  }
+]
